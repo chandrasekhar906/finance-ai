@@ -28,7 +28,32 @@ Visuals are crucial for portfolio projects.
 
 Add a Screenshot: Replace the Add a README placeholder in your repository by uploading your dashboard screenshot to the repository and linking it in the file using markdown: ![Finance.AI Dashboard](Screenshot 2026-06-28 210719.png).
 
+
+
 5. Setup Instructions
 Include a short "How to run" section so other developers can try your code.
 
 List the commands to install dependencies and start the backend/frontend.
+# Navigate to the backend directory
+cd backend
+
+# Create a virtual environment
+python -m venv venv
+# On Windows:
+venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+# Open a new terminal and navigate to the frontend directory
+cd frontend
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+
+# Run the backend server
+uvicorn app.main:app --reload
+
+
